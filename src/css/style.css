@@ -1,0 +1,61 @@
+html{
+    background-color: rgba(40, 40, 40, 1);
+}
+
+p,h1{
+    color: white;
+    font-size: 18px;
+}
+
+/*monitor pc*/
+@media (min-width: 1900px){
+    .gfx-monitor-pc{
+        background-color: rgb(238, 20, 227);
+        margin:5px;
+        min-width: 1000px;
+        max-height: 500px;
+    }
+}
+
+/*mobile*/
+@media (orientation: portrait) and (min-width: 300px) and (max-width: 650px){
+    .gfx-mobile{
+        background-color: rgb(253, 166, 144);
+        margin: 5px;
+        max-width: 300px;
+        max-height: 200px;
+    }
+    h1{
+        padding: 5px;
+        font-size: 14px;
+        text-align: justify;
+    }
+}
+
+@media (orientation: landscape) and (min-width: 700px) and (max-width: 1000px){
+    .gfx-mobile{
+        background-color: rgb(253, 166, 144);
+        margin: 5px;
+        max-width: 500px;
+        max-height: 300px;
+    }
+}
+
+/*tablet*/
+@media (orientation: portrait) and (min-width: 600px) and (max-width: 850px){
+    .gfx-mobile{
+        background-color: rgb(27, 67, 141);
+        margin: 5px;
+        max-width: 70vw;
+        max-height: 400px;
+    }
+}
+
+@media (orientation: landscape) and (min-width: 1000px) and (max-width: 1200px){
+    .gfx-mobile{
+        background-color: rgb(27, 67, 141);
+        margin: 5px;
+        max-width: 70vw;
+        max-height: 400px;
+    }
+}
